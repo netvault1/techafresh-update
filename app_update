@@ -1,7 +1,7 @@
 {
-"versionCode": 18,
-"versionName": "7.2.0",
-"contentText": "What's New?\n• Response Checker Added!\n• Other fixes and improvements.",
-"minSupport": 26,
-"url": "https://apkpure.com/techafresh-vpn-x/com.techafresh.vpn"
+    "versionCode": 19,
+    "versionName": "7.2.1",
+    "contentText": "What's New?\n• Bug fixes and performance improvements.\n• Added Data Compression Toggle.",
+    "minSupport": 26,
+    "url": "https://apkpure.com/techafresh-vpn-x/com.techafresh.vpn"
 }
