@@ -1,7 +1,7 @@
 {
-    "versionCode": 19,
-    "versionName": "7.2.1",
-    "contentText": "What's New?\n• Bug fixes and performance improvements.\n• Added Data Compression Toggle.",
-    "minSupport": 26,
-    "url": "https://apkpure.com/techafresh-vpn-x/com.techafresh.vpn"
+  "versionCode": 20,
+  "versionName": "7.2.2",
+  "contentText": "What's New?\n• Direct In-App Update\n• Overall fixes and improvements.",
+  "minSupport": 26,
+  "url": "https://github.com/netvault1/techafresh-update/releases/download/V7.2.2/app-release.apk"
 }
