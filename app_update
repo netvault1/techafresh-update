@@ -2,6 +2,6 @@
   "versionCode": 20,
   "versionName": "7.2.2",
   "contentText": "What's New?\n• Direct In-App Update\n• Overall fixes and improvements.",
-  "minSupport": 26,
+  "minSupport": 25,
   "url": "https://github.com/netvault1/techafresh-update/releases/download/V7.2.2/app-release.apk"
 }
